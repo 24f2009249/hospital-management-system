@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Doctor's Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <h1>Doctor's Dashboard</h1>
+    <div class="doctor_table"></div>
+        <table class ="admin_doctor1">
+            <tr>
+                <td><h2> Welcome, Doctor</h2></td>
+                <td class = 'right_cell'><a href="#">logout</a></td>
+            </tr>
+        </table>
+        <br>
+    </div>
+    <div class="admin_doctor2">
+        <table class = "upcomingdoctor_table">
+            <h3>Upcoming Appointments</h3>
+            <tr>
+                <th>Sr No.</th>
+                <th>Patient Name</th>
+                <th>Patient History</th>
+                <th>Actions</th>
+            </tr>
+            <tr>
+                <td>1001.</td>
+                <td>Mr. Mohan Saxena</td>
+                <td class = 'right_cell1'>
+                    <form method="get" action="#">
+                        <button type="submit">update</button>
+                    </form>
+                </td>
+                <td class = 'right_cell1'>
+                    <form method="post" action="#" style="display:inline;">
+                        <button type="submit">mark as complete</button>
+                    </form>
+                    <form method="post" action="#" style="display:inline;">
+                        <button type="submit">cancel</button>
+                    </form>
+                </td>
+            </tr>
+        </table>
+
+        <br>
+    </div>
+    <div class="admindoctor_table3">
+        <table class = 'Assigned_table'>
+            <h3>Assigned Patients</h3>
+            <tr>
+                <th>Patients</th>
+                <th>Details</th>
+            </tr>
+
+            <tr>
+                <td>Mr. Abhishek singh</td>
+                <td class="right_cell1">
+                    <form method="get" action="#">
+                        <button><a href="{{url_for('Patient_history')}}">View Detials</a></button>
+                    </form>
+                </td>
+            </tr>
+
+            <tr>
+                <td>Mrs Sunita Gupta</td>
+                <td class="right_cell1">
+                    <form method="get" action="#">
+                        <button><a href="{{url_for('Patient_history')}}">View Detials</a></button>
+                    </form>
+                </td>
+            </tr>
+
+        </table>
+
+        <br>
+    </div>
+        <form method="post" action="#">
+            <button>Provide Availability</button>
+        </form>
+</body>
+</html>

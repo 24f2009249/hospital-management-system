@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Patient History</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="history_table">
+            <h2>Patient History</h2>
+            <p>
+                Patient Name: Mr. Sunita Gupta<br>
+                Doctor's Name: Dr. Vivek Gautam<br>
+                Department: Cardiology
+            </p>
+            <p><button type="submit"><a href = "{{ url_for('admin_dashboard') }}">BACK</a></button></p>
+    
+    <div class="patient_reports_table">
+        <table class = "history_table1">
+            <h2>Patient's Medical Report</h2>
+            <tr>
+                <th>Visit No.</th>
+                <th>Visit Type</th>
+                <th>Tests Done</th>
+                <th>Diagnosis</th>
+                <th>Prescription</th>
+                <th>Medicines</th>
+            </tr>
+            <tr>
+                <td>1</td>
+                <td>In-person</td>
+                <td>ECG</td>
+                <td>Abnormal Heartbeats</td>
+                <td>exercise daily</td>
+                <td>Medicine 1</td>
+            </tr>
+            <tr>
+                <td>2.</td>
+                <td>In-person</td>
+                <td>ECG</td>
+                <td>Abnormal Heartbeats</td>
+                <td>exercise daily</td>
+                <td>Medicine 2</td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>In-person</td>
+                <td>ECG</td>
+                <td>normal Heartbeats</td>
+                <td>continue exercise</td>
+                <td>Medicine 3</td>
+            </tr>
+        </table>
+        <br>
+</body>
+</html>

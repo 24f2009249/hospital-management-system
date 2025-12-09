@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Patient Dashboard</title>
+    <meta name="viewport" content="width=device-width,intial-scale =1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="paitent_table">
+        <table class = patient_table1>
+            <tr>
+                <td><h1>Welcome, Patient</h1></td>
+                <td class = 'right_cell'>
+                    <div class="useful_tabs">
+                        <a href="/">Edit-Profile</a>|
+                        <a href="{{url_for('Patient_history')}}">History</a>|
+                        <a href="/">Logout</a>|
+                    </div>
+                </td>
+            </tr>
+        </table>
+           
+    </div>
+    <div class="departments_table">
+        <table class = "patient_table2">
+        <h2>Departments</h2>
+                <div class="dept_1_table">
+                <td>Cardiology</td>
+                    <td class = 'right_cell'>
+                    <form method="post" action="#" class = "same-line" >
+                        <button><a href="{{url_for('Patient_history')}}">View Detials</a></button>
+                    </form>
+                    </td>
+                <td>Gynaecology</td>
+                    <td class = 'right_cell'>
+                    <form method="post" action="#"  class = "same-line">
+                        <button><a href="{{url_for('Patient_history')}}">View Detials</a></button>
+                    </form>
+                    </td>
+                </div>
+            </tr>
+        </table>                   
+    </div>
+
+    <div class="Upcoming_table">
+        <table class = "patient_table3">
+        <h2>Upcoming Appointments</h2>
+            <tr>
+                <th>Sr.No</th>
+                <th>Doctors Name</th>
+                <th>Depart</th>
+                <th>Date</th>
+                <th>Apoint-Time</th>
+                <th></th>
+                <th></th>
+            </tr>
+            <tr>
+                <td>1001</td>
+                <td>Dr.Vivek Gautam</td>
+                <td>Gynaecology</td>
+                <td>12/12/2024</td>
+                <td>08:30 AM - 09:00</td>
+                <td class = 'right_cell'>
+                    <button class="cancel-btn">cancel</button>
+                </td>
+                <td class = 'right_cell'>
+                    <button class="btn">Re-schedule</button>
+                </td>
+            </tr>
+            <tr>
+                <td>1002</td>
+                <td>Dr.Kaveri Gupta</td>
+                <td>Gastrology</td>
+                <td>12/12/2024</td>
+                <td>08:30 AM - 09:00</td>
+                <td class = 'right_cell'>
+                    <button class="cancel-btn">cancel</button>
+                </td>
+                <td class = 'right_cell'>
+                    <button class="btn">Re-schedule</button>
+                </td>
+            </tr>
+        </table>                   
+    </div>
+</body>
+</html>

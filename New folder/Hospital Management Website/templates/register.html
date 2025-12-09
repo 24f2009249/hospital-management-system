@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Registation</title>
+    <meta name="viewport" content="width=device-width,intial-scale =1.0">
+    <!-- <link rel="stylesheet" href="style1.css"> -->
+</head>
+<body>
+    <div class="register">
+        <h2>Register Form</h2>
+        <form action="/register" method="POST">
+            <div class="input">
+                <input type="text" name="username" placeholder="Full name" required="">
+            
+            </div>
+            <div class="input_1">
+                <input type="text" name="Email ID" placeholder="Email-ID" required="">
+            </div>
+            <div class="input_2">
+                <input type="text" name="password" placeholder="Password" required="">
+            </div>
+            <div class="input_3">
+                <input type="text" name="confirm password" placeholder="Confirm Password" required="">
+            </div>
+            <div class="role">
+                <label for="role">Role:</label>
+                <select name="role" required>
+                    <option value="Admin">Admin</option>
+                    <option value="Doctor">Doctor</option>
+                    <option value="Patient">Patient</option>
+                    
+                </select>
+            </div>
+                <button type="Submit">Register</button>
+        </form>
+        <div class="Login">
+            Already have an account!
+            <a href="{{ url_for('login') }}">Login</a>
+        </div>
+
+    </div>
+
+
+</body>
+</html>

@@ -1,0 +1,285 @@
+body{
+    background-color: rgba(199, 205, 208, 0.986);
+    background-position: center;
+}
+
+.admin_table {
+    width: 100%;
+}
+.admin_head {
+    width: 100%;              
+    border-collapse: collapse;
+}
+.admin_head td {
+    border: 1px solid #000;   
+    padding: 5px;             
+}
+
+
+.right_cell {
+    text-align: right;
+}
+
+.admin_head h2 {
+    margin: 0;
+}
+
+.admin_head form {
+    margin: 0;
+}
+/* second table */
+.admin_table1 {
+    width: 100%;
+}
+.same-line{
+    display: inline;
+}
+.admin_doctor_table {
+    width: 100%;             
+    border-collapse: collapse;
+}
+
+.admin_doctor_table td {
+    border: 1px solid #000;  
+    padding: 5px;             
+}
+
+.right_cell1 {
+    text-align: right;
+}
+.admin_doctor_table h2 {
+    margin: 0;
+}
+
+.admin_doctor_table form {
+    margin: 0;
+}
+
+/* third table */
+.admin_table3 {
+    width: 100%;
+}
+.registered_patient_table {
+    width: 100%;              
+    border-collapse: collapse;
+}
+.registered_patient_table td {
+    border: 1px solid #000;   
+    padding: 5px;             
+}
+
+.right_cell1 {
+    text-align: right;
+}
+
+.registered_patient_table h2 {
+    margin: 0;
+}
+
+.registered_patient_table form {
+    margin: 0;
+}
+/* fourth table */
+.admin_table4 {
+    width: 100%;
+}
+.upcoming_table {
+    width: 100%;              
+    border-collapse: collapse;
+}
+.upcoming_table td {
+    border: 1px solid #000;   
+    padding: 5px;             
+}
+
+.right_cell1 {
+    text-align: right;
+}
+
+.upcoming_table h3 {
+    margin: 0;
+}
+
+.upcoming_tableform {
+    margin: 0;
+}
+
+/* Dcotor's Dashboard tables 
+table 1 */
+.doctor_table {
+    width: 100%;
+}
+.admin_doctor1 {
+    width: 100%;              
+    border-collapse: collapse;
+}
+.admin_doctor1 td {
+    border: 1px solid #000;   
+    padding: 5px;             
+}
+
+
+.right_cell {
+    text-align: right;
+}
+
+.admin_doctor1 h2 {
+    margin: 0;
+}
+
+.admin_doctor1 form {
+    margin: 0;
+}
+
+/* second table */
+.admin_doctor2 {
+    width: 100%;
+}
+.upcomingdoctor_table{
+    width: 100%;              
+    border-collapse: collapse;
+}
+.upcomingdoctor_table td {
+    border: 1px solid #000;   
+    padding: 5px;             
+}
+
+
+.right_cell {
+    text-align: right;
+}
+
+.upcomingdoctor_table h2 {
+    margin: 0;
+}
+
+.upcomingdoctor_table form {
+    margin: 0;
+}
+
+/* third table */
+
+.admindoctor_table3 {
+    width: 100%;
+}
+.Assigned_table{
+    width: 100%;              
+    border-collapse: collapse;
+}
+.Assigned_table td {
+    border: 1px solid #000;   
+    padding: 5px;             
+}
+
+
+.right_cell {
+    text-align: right;
+}
+
+.Assigned_table h2 {
+    margin: 0;
+}
+
+.Assigned_table form {
+    margin: 0;
+}
+
+/* patient_dashboard_table
+table one */
+
+.paitent_table {
+    width: 100%;
+}
+.patient_table1{
+    width: 100%;              
+    border-collapse: collapse;
+}
+.patient_table1 td {
+    border: 1px solid #000;   
+    padding: 5px;             
+}
+.right_cell {
+    text-align: right;
+}
+
+.patient_table1 h2 {
+    margin: 0;
+}
+
+.patient_table1 form {
+    margin: 0;
+}
+
+/* table 3 */
+.departments_table {
+    width: 100%;
+}
+.patient_table2{
+    width: 100%;              
+    border-collapse: collapse;
+}
+.patient_table2 td {
+    border: 1px solid #000;   
+    padding: 5px;             
+}
+.right_cell {
+    text-align: right;
+}
+
+.patient_table2 h2 {
+    margin: 0;
+}
+
+.patient_table2 form {
+    margin: 0;
+}
+
+/* table 4 */
+.Upcoming_table {
+    width: 100%;
+}
+.patient_table3{
+    width: 100%;              
+    border-collapse: collapse;
+}
+.patient_table3 td {
+    border: 1px solid #000;   
+    padding: 5px;             
+}
+.right_cell {
+    text-align: right;
+}
+
+.patient_table3 h2 {
+    margin: 0;
+}
+
+.patient_table3 form {
+    margin: 0;
+}
+
+
+/* Patient_history */
+.patient_reports_table{
+    width: 100%;
+}
+.history_table1{
+    width: 100%;              
+    border-collapse: collapse;
+}
+.history_table1 td {
+    border: 1px solid #000;   
+    padding: 5px;             
+}
+.right_cell {
+    text-align: right;
+}
+
+.history_table1 h2 {
+    margin: 0;
+}
+
+.history_table1 form {
+    margin: 0;
+
+}

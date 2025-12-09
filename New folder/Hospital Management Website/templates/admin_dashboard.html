@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+<body>
+
+    <h2>Admin Dashboard</h2>
+    <div class="admin_table">
+        <table class = "admin_head">
+            <tr>
+                <td><h2>Welcome, Admin</h2></td>
+                <td class = 'right_cell'>
+                    <form method="get" action="#">
+                        <input type="text" name="query" size="30" placeholder="doctor, patient, department">
+                        <button type="submit">search</button>
+                    </form>
+                </td>
+            </tr>
+        </table>
+
+        <br>
+    </div>
+    <div class = 'admin_table1'>
+        <table class="admin_doctor_table">
+            <h3>Registered Doctors</h3>
+                <tr>
+                    <td>
+                        Dr. Vivek Gautam
+                    </td>
+                    <td class = 'right_cell1'>
+                        <form method="post" action="#" class = "same-line">
+                            <button type="submit">edit</button>
+                        </form>
+                        <form method="post" action="#" class = "same-line">
+                            <button type="submit">delete</button>
+                        </form>
+                        <form method="post" action="#" class = "same-line">
+                            <button type="submit">blacklist</button>
+                        </form>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        Dr. Kaveri Gupta
+                    </td>
+                    <td class = 'right_cell1'>
+                        <form method="post" action="#" class = "same-line">
+                            <button type="submit">edit</button>
+                        </form>
+                        <form method="post" action="#" class = "same-line">
+                            <button type="submit">delete</button>
+                        </form>
+                        <form method="post" action="#" class = "same-line">
+                            <button type="submit">blacklist</button>
+                        </form>
+                    </td>
+                </tr>
+        </table>
+    </div>
+    <div class="add_doctor"></div>
+        <p>
+            <form method="get" action="#" style="margin:0;">
+                <button type="submit"><a href ="{{ url_for('register')}}">Add New Doctor</a></button>
+            </form>
+        </p>
+    </div>
+    <div class="admin_table3">
+        <table class ="registered_patient_table">
+            <h3>Registered Patients</h3>
+                <tr>
+                    <td>Mr. Abhishek Singh</td>
+                    <td class="right_cell1">
+                        <form method="post" action="#"class = "same-line" >
+                            <button type="submit">edit</button>
+                        </form>
+                        <form method="post" action="#" class = "same-line">
+                            <button type="submit">delete</button>
+                        </form>
+                        <form method="post" action="#" class = "same-line">
+                            <button type="submit">blacklist</button>
+                        </form>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Mrs Sunita Gupta</td>
+                    <td class="right_cell1">
+                        <form method="post" action="#" class = "same-line">
+                            <button type="submit">edit</button>
+                        </form>
+                        <form method="post" action="#" class = "same-line">
+                            <button type="submit">delete</button>
+                        </form>
+                        <form method="post" action="#" class = "same-line">
+                            <button type="submit">blacklist</button>
+                        </form>
+                    </td>
+                </tr>
+        </table>
+
+        <br>
+    </div>
+    <div class="admin_table4">
+        <table class = "upcoming_table">
+            <h3>Upcoming Appointments</h3>
+                <tr>
+                    <th>Sr No.</th>
+                    <th>Patient Name</th>
+                    <th>Doctor Name</th>
+                    <th>Department</th>
+                    <th>Patient History</th>
+                </tr>
+                <tr>
+                    <td>1001</td>
+                    <td>Mr.Arvind singh</td>
+                    <td>Dr.Vivek Gautam</td>
+                    <td>Cardiology</td>
+                    <td class="right_cell1" >
+                        <form method="get" action="#">
+                            <button type="submit"><a href = "{{url_for('Patient_history')}}">View</a></button>
+                        </form>
+                    </td>
+                </tr>
+        </table>
+        <br>
+    </div>
+</body>
+</html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,intial-scale=1.0">
+    <title>Login</title>
+</head>
+<body>
+    <div class="content">
+        <div class="login_tab">
+            <div class="login_1">
+                <span>Login</span>
+            </div>
+            <form action="/login" method="POST">
+                <div class="input_login">
+                    <input type="text" name="username" id="username" class="input-field" required>
+                    <label for="username" class="lab">Username</label>
+
+                    <!-- <input type="text" name="user" id="User" class="input-field" required="">
+                    <label for="User" class="lab">Username</label> -->
+                </div>
+                <div class="input_login">
+                    <input type="password" name="password" id="password" class="input-field" required="">
+                    <label for="password" class="lab">Password</label>
+                </div>
+                <div class="remember">
+                    <div class="remember_me"></div>
+                    <input type="checkbox" id="remember">
+                    <label for="remember">Remember-Me</label>
+                </div>
+                <div class="input_login">
+                    <input type="submit" class="input_submit" value="Login">
+                </div>
+            </form>
+            <div class="register">
+                <span>Don't have an account? register with us <a href= "{{ url_for('register') }}">Register</a></span>
+            </div>
+            </div>
+    </div>
+
+
+</body>
+</html>
